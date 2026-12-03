@@ -417,6 +417,18 @@ const SLIDES = [
   },
   {
     section: "Projects",
+    title: "Hollow Hive Animatronic Pumpkin",
+    role: "1st Place, Wire Lion 2026 Halloween Competition · October 2026",
+    points: [
+      "A reactive animatronic pumpkin: a Raspberry Pi Zero 2 W animates two round eye displays and reads an ultrasonic distance sensor, then sends text commands over UART to an ESP32 that drives the leg and sway servos and the lift and head-spin motors.",
+      "Led system integration across the Raspberry Pi and ESP32, from the serial command link and power wiring (2S LiPo with 12 V and 6 V rails) to hardware testing.",
+      "Debugged Wi-Fi dropouts from an underpowered Pi supply, noisy serial startup, and missing encoder pull-ups, and wrote the project's technical report."
+    ],
+    link: { label: "Watch the demo on YouTube", href: "https://www.youtube.com/watch?v=BGYTVnDWbCk&t=30s" },
+    tint: "#6b3a1a", media: { type: "image", src: "/media/hollow-hive.jpg", fit: "contain" }
+  },
+  {
+    section: "Projects",
     title: "Lightsaber Duel Game",
     role: "Microchip DevDay Hackathon winner · Best Project Award, 2026",
     points: [
@@ -436,7 +448,8 @@ const SLIDES = [
       "On the schematic, assembly, and documentation teams: traced the battery-to-ground power path, soldered through-hole parts with correct polarity, and co-wrote the technical summary.",
       "Reworked solder bridges and incomplete through-hole joints, then tested power, display, game switching, and audio."
     ],
-    link: null, tint: "#1f4a3a", media: { type: "image", src: "/media/game-machine.jpg", fit: "contain" }
+    link: { label: "Project page on wirelionengineering.com", href: "https://www.wirelionengineering.com/projects/hu-001c-game-machine" },
+    tint: "#1f4a3a", media: { type: "image", src: "/media/game-machine.jpg", fit: "contain" }
   },
   {
     section: "Projects",
@@ -460,6 +473,19 @@ const SLIDES = [
   },
 
   // ---- Teaching & leadership ----
+  {
+    section: "Teaching & leadership",
+    title: "Director of Marketing & Communications",
+    role: "Wire Lion Engineering Club · UCCS",
+    points: [
+      "Officer of UCCS's student-led electrical and computer engineering club, which has more than 60 members.",
+      "Designed and built the club's website, wire animation included, with project pages, technical documents, and a team page.",
+      "Project lead on a four-way traffic light intersection: a scale model with four traffic signals wired and coded on an Arduino to run a coordinated red, yellow, and green cycle.",
+      "Also helped solder, assemble, and document the club's light-activated alarm and handheld game machine builds."
+    ],
+    link: { label: "wirelionengineering.com", href: "https://www.wirelionengineering.com/" },
+    tint: "#2a2f45", media: { type: "image", src: "/media/wire-lion-traffic-light.jpg", position: "center 40%" }
+  },
   {
     section: "Teaching & leadership",
     title: "CircuitPython Instructor",
@@ -506,9 +532,9 @@ const SLIDES = [
     points: [
       "Languages: Python, JavaScript, TypeScript, HTML/CSS",
       "AI & APIs: Claude API, OpenAI API, prompt engineering, streaming SSE, Web Serial API",
-      "Web: React, Vite, Tailwind, Node, Express, Vercel, Railway",
+      "Web: React, Next.js, Vite, Tailwind, Node, Express, Vercel, Railway",
       "Auth & Data: Microsoft Entra ID (MSAL, JWT), Auth0 (PKCE), Neon Postgres",
-      "Embedded: CircuitPython, Microchip PyKit Explorer, Microchip Curiosity board, IMU/NeoPixel/LCD peripherals",
+      "Embedded: Raspberry Pi, ESP32, Arduino, CircuitPython, Microchip PyKit Explorer and Curiosity boards, UART/SPI, servos and encoder motors, IMU/NeoPixel/LCD peripherals, soldering",
       "Tools: GitHub, VS Code, Shopify, Google Apps Script"
     ],
     link: null, tint: "#1f3d5c", media: null
@@ -522,6 +548,7 @@ const SLIDES = [
     points: [
       "Anthropic AI Fluency · Anthropic Claude 101 (Claude Corps prerequisites, completed)",
       "2026 Superintendent's Outstanding Citizenship Award",
+      "1st Place, Wire Lion Engineering Club Halloween Competition (2026), Hollow Hive animatronic pumpkin",
       "Best Project Award, Microchip DevDay Hackathon (2026)",
       "2025 Track & Field MVP · 2024 AZ Track & Field All-Academic Team · 2023 Freshman MVP",
       "CTE Software and Design Knight Award",
