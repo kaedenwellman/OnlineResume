@@ -15,6 +15,7 @@ Personal resume/portfolio site. People reach it by scanning a QR code on Kaeden'
 ```
 /index.html     the entire site
 /resume.pdf     resume served by "View my full resume" and "Download PDF"
+/og.jpg         1200x630 link-preview image (og:image in <head>); regenerate if the name or photo changes
 /media/         slide photos and videos (create when first needed)
 /CLAUDE.md      this file
 ```
